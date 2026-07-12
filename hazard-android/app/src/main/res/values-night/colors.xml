@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Adjust primary colors for dark mode to be more legible -->
+    <color name="primary">#90CAF9</color> <!-- Lighter blue -->
+    <color name="primary_dark">#64B5F6</color>
+    <color name="accent">#FF80AB</color>
+
+    <color name="bg_light">#121212</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="divider">#333333</color>
+</resources>
